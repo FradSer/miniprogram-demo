@@ -17,3 +17,7 @@ scopes:
       description: cloud functions and database logic in cloudfunctions/; does not cover client-side cloud API usage in miniprogram/
     - name: pkg-ext
       description: Extended WeUI and adaptation modules in miniprogram/packageExtend/; does not cover standard component demos
+    - name: resale
+      description: luxury resale marketplace module in resale/; does not cover general mini program framework logic
+    - name: srv
+      description: backend server implementation in server/; does not cover mini program client-side code
