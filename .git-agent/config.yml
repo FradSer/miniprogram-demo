@@ -1,0 +1,19 @@
+scopes:
+    - name: app
+      description: global app configuration and lifecycle in miniprogram/; does not cover specific component/page features
+    - name: comp
+      description: common UI components in miniprogram/components/ and navigation-bar/ in miniprogram/; does not cover specific package components
+    - name: pkg-api
+      description: API demo packages in miniprogram/packageAPI/; covers AR, AI, device, and chat-tool examples
+    - name: pkg-comp
+      description: component demos in miniprogram/packageComponent/; covers view, form, media, and navigation elements
+    - name: pkg-extend
+      description: extended WeUI components and adapt modules in miniprogram/packageExtend/; covers base and operate categories
+    - name: pkg-sky
+      description: Skyline rendering examples and router in miniprogram/packageSkyline/ and miniprogram/packageSkylineRouter/; does not cover standard component demos
+    - name: pkg-xr
+      description: XR-Frame 3D scene demos in miniprogram/packageXRFrame/; does not cover standard AR API modules
+    - name: cloud
+      description: cloud functions and database logic in cloudfunctions/; does not cover client-side cloud API usage in miniprogram/
+    - name: pkg-ext
+      description: Extended WeUI and adaptation modules in miniprogram/packageExtend/; does not cover standard component demos
