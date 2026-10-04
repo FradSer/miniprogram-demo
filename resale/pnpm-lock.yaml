@@ -1,0 +1,22 @@
+lockfileVersion: '9.0'
+
+settings:
+  autoInstallPeers: true
+  excludeLinksFromLockfile: false
+
+importers:
+
+  .:
+    dependencies:
+      weui-miniprogram:
+        specifier: ^1.5.6
+        version: 1.5.6
+
+packages:
+
+  weui-miniprogram@1.5.6:
+    resolution: {integrity: sha512-bGRHUdrQkFf6FzNT5UTapAMRdZQF0UP2uKu9ZR4MkPNwO3cWzlrkW8vBLxdS6k02O3VeNFATj/AsBCjHAsMBzA==}
+
+snapshots:
+
+  weui-miniprogram@1.5.6: {}

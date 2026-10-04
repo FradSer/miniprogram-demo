@@ -1,0 +1,45 @@
+{
+  "pages": [
+    "pages/shop/shop",
+    "pages/detail/detail",
+    "pages/checkout/checkout",
+    "pages/orders/orders",
+    "pages/sell/sell",
+    "pages/manage/manage"
+  ],
+  "window": {
+    "navigationBarTitleText": "拾藏 · 二手精品",
+    "navigationBarBackgroundColor": "#faf8f4",
+    "navigationBarTextStyle": "black",
+    "backgroundColor": "#faf8f4"
+  },
+  "tabBar": {
+    "color": "#77716a",
+    "selectedColor": "#8b283e",
+    "backgroundColor": "#faf8f4",
+    "list": [
+      {
+        "pagePath": "pages/shop/shop",
+        "text": "逛精品"
+      },
+      {
+        "pagePath": "pages/sell/sell",
+        "text": "我要寄卖"
+      },
+      {
+        "pagePath": "pages/orders/orders",
+        "text": "我的订单"
+      },
+      {
+        "pagePath": "pages/manage/manage",
+        "text": "库存管理"
+      }
+    ]
+  },
+  "sitemapLocation": "sitemap.json",
+  "usingComponents": {
+    "mp-searchbar": "/miniprogram_npm/weui-miniprogram/searchbar/searchbar",
+    "mp-cells": "/miniprogram_npm/weui-miniprogram/cells/cells",
+    "mp-cell": "/miniprogram_npm/weui-miniprogram/cell/cell"
+  }
+}

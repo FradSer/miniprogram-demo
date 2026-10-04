@@ -1,0 +1,14 @@
+{
+  "name": "scp-luxury-resale",
+  "version": "0.1.0",
+  "private": true,
+  "description": "二手奢侈品管理销售微信小程序",
+  "scripts": {
+    "test": "node --test ../test/resale/*.test.cjs",
+    "build:weui": "node scripts/build-weui.cjs",
+    "check:templates": "node scripts/check-templates.cjs"
+  },
+  "dependencies": {
+    "weui-miniprogram": "^1.5.6"
+  }
+}
